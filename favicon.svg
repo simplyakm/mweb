@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    rect { fill: #161615; }
+    text { fill: #fbfbfa; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-weight: 600; font-size: 16px; letter-spacing: -0.04em; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #f0efe9; }
+      text { fill: #111111; }
+    }
+  </style>
+  <rect width="32" height="32" rx="8" />
+  <text x="16" y="21.5" text-anchor="middle">A</text>
+</svg>

@@ -1,0 +1,35 @@
+# Aashish Kumar
+
+<hello@simplyakm.com>
+
+Product lead at Google, working on AI personalization and memory. Previously spent 18+ years building products and software across AI, fintech, and cloud.
+
+## Work
+
+* 2022 - Present: Google, Product Lead
+* 2021 - 2022: PhonePe, Group Product Manager
+* 2020 - 2021: Razorpay, Senior Product Manager
+* 2019 - 2020: ManagedCloud, Founder
+* 2014 - 2019: Cambium Networks, Product Manager
+* 2013 - 2014: Nagravision, Senior Software Engineer
+* 2011 - 2013: Oracle, Applications Engineer
+* 2010 - 2011: Verifone, IT Analyst
+* 2008 - 2010: Supervalu, Specialist
+* 2007 - 2008: Expressin.net, Founder
+
+## Personal Projects
+
+* SaveShot <https://saveshot.simplyakm.com/>
+  Chrome extension to capture, annotate, redact, and autosave screenshots to Google Drive.
+
+## Education
+
+* 2011: Symbiosis Centre for Distance Learning, PG Diploma in Information Technology
+* 2008: Govt. Engineering College Bikaner, B.E. in Electronics & Communication
+
+## Links
+
+* Website: <https://simplyakm.com/>
+* Twitter: <https://x.com/_simplyakm>
+* GitHub: <https://github.com/simplyakm>
+* LinkedIn: <https://www.linkedin.com/in/simplyakm-ai-product-manager/>
