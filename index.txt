@@ -19,7 +19,7 @@ Product lead at Google, working on AI personalization and memory. Previously spe
 
 ## Personal Projects
 
-* SaveShot <https://saveshot.simplyakm.com/>
+* SaveShot <https://chromewebstore.google.com/detail/eilmbilnlihhddjdmdpppalfnbnieppf>
   Capture, annotate, and autosave Chrome screenshots to Google Drive.
 
 ## Education
