@@ -20,7 +20,7 @@ Product lead at Google, working on AI personalization and memory. Previously spe
 ## Personal Projects
 
 * SaveShot <https://saveshot.simplyakm.com/>
-  Chrome extension to capture, annotate, redact, and autosave screenshots to Google Drive.
+  Capture, annotate, and autosave Chrome screenshots to Google Drive.
 
 ## Education
 
